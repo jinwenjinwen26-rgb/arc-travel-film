@@ -1,0 +1,40 @@
+shot	start	end	zh	en	kind	shade	change	zh2	en2	motion
+1	0	41	花莲	HUALIEN · TAIWAN	hero	0.125				依照片重构清水断崖。小船缓行约一个船身，保留原长度的尾流
+2	41	73	秀林・太鲁阁峡谷	XIULIN · TAROKO GORGE	scene	0.09				溪水两度拍上大理岩，飞溅后滑落
+3	73	88	富里・六十石山	FULI · LIUSHIDAN MOUNTAIN	scene	0.09				近处几株金针花微动，花瓣随风翻落
+4	88	103	丰滨・新社梯田	FENGBIN · XINSHE RICE TERRACES	scene	0.22				一小截穗梢和带壳稻谷顺风吹起，近处稻穗轻弯，远处海浪进岸
+5	103	117	丰滨・石梯坪	FENGBIN · SHITIPING	scene	0.16				礁岩上方改用连续实拍海浪，保留浪花和潮池水纹
+6	117	123	花莲市・花莲渔港	HUALIEN CITY · FISHING PORT	scene	0.17				浮球固定，船影随水面变化，海鸟掠过
+7	123	131	花莲港・赏鲸豚	HUALIEN PORT · DOLPHIN WATCHING	scene	0.16				背部位置固定，水花沿背鳍滑过
+8	131	146	丰滨・长虹桥	FENGBIN · CHANGHONG BRIDGE	scene	0.27				实拍，前景树叶掠过桥拱
+9	146	164	瑞穗・秀姑峦溪	RUISUI · XIUGULUAN RIVER	scene	0.16				船头仅微幅起伏，急流和水花独立移动
+10	164	180	寿丰・鲤鱼潭	SHOUFENG · LIYU LAKE	scene	0.235				固定船头和码头，保留湖面波纹和反光
+11	180	197	寿丰・莫内花园	SHOUFENG · MONET GARDEN	scene	0.07				白拱桥、睡莲和两尾锦鲤
+12	197	215	玉里・客城铁桥	YULI · KECHENG BRIDGE	scene	0.34				列车驶过红色桥拱
+13	215	230	吉安・庆修院	JI’AN · KEISHUIN	scene	0.29				日式院落，水滴落在石钵内
+14	230	247	凤林・林田山	FENGLIN · LINTIANSHAN	scene	0.29				固定木屋和屋瓦，保留树间落叶与光影
+15	247	265	瑞穗・瑞穗牧场	RUISUI · RUISUI RANCH	scene	0.28				近景牛背固定，远处乳牛抬头和甩尾
+16	265	275	富里・富里米	FULI · FULI RICE	food	0.21				竹篮与米粒缓慢旋转
+17	275	287	花莲市・鲜肉扁食	HUALIEN CITY · PORK WONTONS	food	0.16				瓷碗与扁食缓慢旋转
+18	287	309	花莲香・鲜虾红油抄手	HUALIEN XIANG · SHRIMP WONTONS IN CHILI OIL	food	0.09				白碗、抄手与虾仁缓慢旋转
+19	309	323	玉里・玉里面	YULI · LOCAL NOODLES	food	0.11				碗里的肉片、面和配料缓慢旋转
+20	323	333	寿丰・黄金蚬	SHOUFENG · GOLDEN CLAMS	food	0.1				碗、蚬壳与汤面缓慢旋转
+21	333	345	凤林・剥皮辣椒	FENGLIN · PICKLED CHILIES	food	0.09				碗与剥皮辣椒缓慢旋转
+22	345	355	花莲市・炸蛋葱油饼	HUALIEN CITY · SCALLION PANCAKE	food	0.07				完整的炸蛋葱油饼缓慢旋转
+23	355	364	花莲市・公正包子	HUALIEN CITY · GONGZHENG BAOZI	food	0.1				敞开的蒸笼与包子缓慢旋转
+24	364	377	花莲市・花生麻糬	HUALIEN CITY · PEANUT MOCHI	food	0.08				整颗麻糬上撒落浅金色花生粉，白瓷盘缓慢旋转
+25	377	386	花莲市・花莲薯	HUALIEN CITY · SWEET POTATO CAKE	food	0.14				微露金黄内馅的花莲薯缓慢旋转
+26	386	393	光复・糖厂冰品	GUANGFU · SUGAR FACTORY ICE CREAM	food	0.24				红豆冰淇淋缓慢旋转
+27	393	403	新城・佳兴柠檬汁	XINCHENG · JIAXING LEMON JUICE	food	0.21				杯缘、柠檬汁与冰块缓慢旋转
+28	403	412	瑞穗・舞鹤蜜香红茶	RUISUI · WUHE BLACK TEA	scene	0.14				茶叶位置固定，叶尖的露珠受重力拉长、落下
+29	412	421	瑞穗・鹤冈文旦	RUISUI · HEGANG POMELO	scene	0.12				果身固定，减少叶片位移，取消重复的落水效果
+30	421	431	光复・马太鞍湿地	GUANGFU · MATAI’AN WETLAND	scene	0.14				睡莲固定，蜻蜓从花瓣飞起
+31	431	437	寿丰・丰田玉	SHOUFENG · FENGTIAN JADE	scene	0.11				移除落水珠，光束扫过固定的玉石切面
+32	437	446	瑞穗・瑞穗温泉	RUISUI · HOT SPRINGS	scene	0.17				定住竹林与池沿，池水波纹和蒸气继续流动
+33	446	454	寿丰・海洋公园	SHOUFENG · OCEAN PARK	scene	0.12				改用连续帧呈现鱼群摆尾与气泡上升
+34	454	463	秀林・太鲁阁族织纹	XIULIN · TRUKU WEAVING	scene	0.12				固定织纹，让线从布面穿过
+35	463	470	花莲市・联合丰年节	HUALIEN CITY · HARVEST FESTIVAL	scene	0.1				牵手围舞的两个同心圆
+36	470	476	花莲市・东大门夜市	HUALIEN CITY · DONGDAMEN NIGHT MARKET	scene	0.05				灯笼固定，摊前人影交错并有热气升起
+37	476	482	花莲市・跨年烟火	HUALIEN CITY · NEW YEAR FIREWORKS	scene	0.06				夜空固定，连续呈现烟火绽放与拖尾
+38	482	535	花东纵谷・夕照	EAST RIFT VALLEY · SUNSET	closing	0.09	512	下一站	NEXT STOP	云海涌进山谷，鸟群掠过下沉的夕阳，17.07 秒换成「下一站」
+39	535	604	花莲	HUALIEN · TAIWAN	hero	0.125				新城七星潭，从海上俯视白浪和沿岸行人
