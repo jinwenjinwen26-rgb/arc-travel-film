@@ -1,0 +1,4 @@
+interface:
+  display_name: "弧形文旅短片"
+  short_description: "一句话生成弧形卡点文旅短片：4K 快速线 + 双语沿弧字卡精修线"
+  default_prompt: "用 $arc-travel-film 给西安做一条 20 秒 4K 弧形卡点文旅宣传片。"
