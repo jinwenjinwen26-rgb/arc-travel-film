@@ -1,0 +1,16 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+demo-output/
+render-output/
+work/
+.release-assets/
+*.mp4
+*.mov
+*.png
+*.jpg
+*.ttf
+*.ttc
